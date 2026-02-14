@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZOVOX_TECH - Gaming Electronics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #fff;
+        }
+        header {
+            background-color: #333;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 1rem;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+        }
+        section {
+            padding: 2rem;
+            text-align: center;
+        }
+        .product-grid {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .product {
+            background-color: #333;
+            margin: 1rem;
+            padding: 1rem;
+            border-radius: 8px;
+            width: 300px;
+        }
+        .product img {
+            width: 100%;
+            height: auto;
+        }
+        button {
+            background-color: #ff4500;
+            color: #fff;
+            border: none;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        button:hover {
+            background-color: #e63900;
+        }
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 0.5rem;
+            margin: 0.5rem 0;
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #555;
+            border-radius: 4px;
+        }
+        footer {
+            background-color: #333;
+            text-align: center;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ZOVOX_TECH</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Welcome to ZOVOX_TECH</h2>
+        <p>Level up your gaming experience with cutting-edge electronics designed for gamers.</p>
+        <img src="https://via.placeholder.com/800x400?text=Gaming+Setup" alt="Gaming Setup" width="100%">
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Mechanical+Keyboard" alt="Mechanical Keyboard">
+                <h3>RGB Mechanical Keyboard</h3>
+                <p>Customizable keys with per-key RGB lighting.</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Gaming+Mouse" alt="Gaming Mouse">
+                <h3>Precision Gaming Mouse</h3>
+                <p>High DPI sensor for ultimate accuracy.</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Gaming+Headset" alt="Gaming Headset">
+                <h3>Surround Sound Headset</h3>
+                <p>Immersive audio with noise cancellation.</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>ZOVOX_TECH is dedicated to creating high-performance electronics for gamers. From keyboards to peripherals, we ensure every product enhances your gameplay.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 ZOVOX_TECH. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Thank you for your message! We\'ll get back to you soon.');
+            // In a real site, you'd send this to a server
+        });
+    </script>
+</body>
+</html>
